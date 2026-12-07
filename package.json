@@ -1,0 +1,24 @@
+{
+  "name": "landing-tekofit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page de Tekofit, la plataforma para entrenadores y nutricionistas.",
+  "scripts": {
+    "build": "npm run build:css",
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --watch"
+  },
+  "keywords": [
+    "tekofit",
+    "landing",
+    "entrenadores",
+    "nutricion",
+    "tailwind"
+  ],
+  "author": "Tekofit",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
